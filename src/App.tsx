@@ -5,10 +5,9 @@ import Isla from './Isla';
 
 function App() {
   return (
-    // Fondo con degradado usando clases de Tailwind (slate-100 a white)
     <div className="relative w-full h-screen bg-radial from-white to-slate-300">
       
-      {/* --- NAVBAR ESTILO SHADCN --- */}
+
       <nav className="absolute top-0 w-full z-10 flex justify-between items-center px-10 py-6 backdrop-blur-md bg-white/30 border-b border-white/20">
         <div className="text-2xl font-black tracking-tighter text-slate-800">
           REBEX<span className="text-blue-600">TECH</span>
@@ -22,7 +21,7 @@ function App() {
         </div>
       </nav>
 
-      {/* --- TEXTO PRINCIPAL --- */}
+
       <div className="absolute top-1/4 left-10 z-10 max-w-md pointer-events-none">
         <h1 className="text-6xl font-bold text-slate-900 leading-tight">
           Acueducto <br /> 
@@ -36,7 +35,7 @@ function App() {
         </p>
       </div>
 
-      {/* --- ESCENARIO 3D --- */}
+  
       <Canvas camera={{ position: [0, 5, 15], fov: 40 }}>
         <ambientLight intensity={0.8} />
         <pointLight position={[10, 10, 10]} intensity={1.5} />
@@ -66,7 +65,7 @@ function App() {
         />
       </Canvas>
 
-      {/* --- FOOTER PEQUEÑO --- */}
+
       <div className="absolute bottom-6 right-10 text-xs text-slate-400 uppercase tracking-widest">
         Desarrollado por Rebeca • 2026
       </div>
